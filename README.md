@@ -27,9 +27,9 @@ Historial data on:
 
 Source: https://www.census.gov/library/publications/1975/compendia/hist_stats_colonial-1970.html
 
-## `inflation-forecasts`
+## `inflation-forecasts-and-interest-rates`
 
-Download and manage inflation forecast data from the Survey of Professional Forecasters (https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/survey-of-professional-forecasters).
+Annual and quarterly data on the median one-year-ahead GDP deflator inflation forecast from the Survey of Professional Forecasters (https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/survey-of-professional-forecasters), actual GDP deflator inflation over the following year, and the one-year Treasury rate, from 1970. Each row is dated by when the forecast was made, so the *ex ante* real interest rate is the interest rate minus the forecast. These are the data described in Jenkins, "Teaching Inflation Expectations with Professional Forecast Data and a Classroom Experiment" (https://github.com/letsgoexploring/teaching-inflation-expectations).
 
 ## `oecd-unemployment`
 
@@ -38,10 +38,6 @@ Download, manage, and export international unemployment data. Primary data sourc
 ## `quantity-theory`
 
 Program for constructing datasets including long-run average rates of money (M1) growth, real GDP growth, and CPI inflation for each country for which there is at least 10 years of continuously available data for each variable. Data is downloaded from the World Bank World Development Indicators using the wbdata api.
-
-## `real-rate`
-
-Program for constructing a dataset that includes the 1-year T-bill rate, the 1-year ahead inflation forecast from the Survey of Professional Forecasters reported by the Federal Reserve Bank of Philadelphia, the 1-year ahead actual rate of inflation, and the one-year ahead actual growth rate in real consumption expenditures for the US. The data are from 1971.
 
 ## `sargent1982`
 
